@@ -1,0 +1,8 @@
+<Project>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageVersion Include="Lib.One" Version="1.0.0" />
+    <PackageVersion Include="Lib.Two" Version="1.0.0" />
+  </ItemGroup>
+</Project>

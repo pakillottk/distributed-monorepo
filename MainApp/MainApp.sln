@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30804.86
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MainApp", "MainApp.csproj", "{4056E0D8-6AD9-4F0F-AA83-8A34F666A179}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Scripts", "Scripts", "{677F0CD3-3AC7-4CF2-B267-E65F77C021F4}"
+	ProjectSection(SolutionItems) = preProject
+		add-dep.ps1 = add-dep.ps1
+		add-ref.ps1 = add-ref.ps1
+		del-ref.ps1 = del-ref.ps1
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4056E0D8-6AD9-4F0F-AA83-8A34F666A179}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4056E0D8-6AD9-4F0F-AA83-8A34F666A179}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4056E0D8-6AD9-4F0F-AA83-8A34F666A179}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4056E0D8-6AD9-4F0F-AA83-8A34F666A179}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79BEC52D-1E62-434E-9C84-CE55E7ECF2A3}
+	EndGlobalSection
+EndGlobal

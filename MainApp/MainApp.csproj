@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net5.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="add-dep.ps1" />
+    <None Remove="add-ref.ps1" />
+    <None Remove="del-ref.ps1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../dev-shared\Lib.One\Lib.One.csproj" Condition="'$(Configuration)'=='Debug' and Exists('../dev-shared/Lib.One/Lib.One.csproj')" />
+    <PackageReference Include="Lib.One" Condition="'$(Configuration)'!='Debug' or !Exists('../dev-shared/Lib.One/Lib.One.csproj')" />
+    <ProjectReference Include="../dev-shared\Lib.Two\Lib.Two.csproj" Condition="'$(Configuration)'=='Debug' and Exists('../dev-shared/Lib.Two/Lib.Two.csproj')" />
+    <PackageReference Include="Lib.Two" Condition="'$(Configuration)'!='Debug' or !Exists('../dev-shared/Lib.Two/Lib.Two.csproj')" />
+  </ItemGroup>
+</Project>
